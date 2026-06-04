@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551548592829",
+    "project_id": "zuri-lodge-android-application",
+    "storage_bucket": "zuri-lodge-android-application.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551548592829:android:337fd9b3a666d1b662cdd4",
+        "android_client_info": {
+          "package_name": "com.lukeke.zurilodgeapllicationproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVCZkNEP8HdwKck6ju-DtFBdqyaLS7u-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
